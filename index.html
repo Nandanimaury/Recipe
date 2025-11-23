@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Recipe Finder</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    
+    <main>
+      <section id="recip">
+        <h1>Recipe Finder</h1>
+        <p>Search mouth watering recipe to satisfy your craving</p>
+        <h3>Total Calories of Favorites: <span id="favCalories">0</span></h3>
+        <input type="text" id="search" placeholder="Search recipe..." />
+      </section>
+
+      <section id="rec">
+        <form id="recipeForm">
+          <input type="text" id="name" placeholder="Recipe Name" required />
+          <input type="text" id="ingredients" placeholder="Ingredients (comma separated)" required />
+          <input type="number" id="calories" placeholder="Calories" required min="0" />
+          <button type="submit" id="savebtn">Save Recipe</button>
+        </form>
+      </section>
+
+      <section>
+        <ul id="recip-list"></ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
